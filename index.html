@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fish Aquarium</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell" id="gameShell">
+      <header class="topbar">
+        <div class="level-badge"><span id="levelNumber">2</span></div>
+        <div class="xp"><span class="xp-icon">XP</span><span id="xpValue">120</span></div>
+        <div class="task-strip">
+          <button class="task-button" id="taskButton" title="Primera tarea">
+            <span class="book-icon">▦</span>
+            <span>Primera tarea</span>
+            <b>⌄</b>
+          </button>
+          <div class="toolbar-icons">
+            <button class="round-tool" title="Objetos ocultos">••<br>••</button>
+            <div class="progress-item"><span class="fish-mini">♛</span><strong id="energy">110</strong></div>
+            <div class="coin-stack"><span class="coin">●</span><strong id="coins">120</strong><button id="coinPlus">+</button></div>
+            <button class="heart-tool" title="Vida">♥ <b id="hearts">6</b><span>+</span></button>
+          </div>
+          <div class="energy-bar"><i id="energyBar"></i></div>
+          <div class="pink-separator"></div>
+        </div>
+      </header>
+
+      <section class="aquarium" id="aquarium">
+        <div class="glow"></div>
+        <div class="bubbles" id="bubbles"></div>
+
+        <div class="fish fish-one" data-fish="1" role="button" aria-label="Pez dorado">
+          <span class="tail"></span><span class="body"><i class="fin"></i><i class="eye"></i></span>
+          <span class="lower-fin"></span>
+        </div>
+        <div class="fish fish-two" data-fish="2" role="button" aria-label="Pez dorado">
+          <span class="tail"></span><span class="body"><i class="fin"></i><i class="eye"></i></span>
+          <span class="lower-fin"></span>
+        </div>
+        <div class="fish fish-three" data-fish="3" role="button" aria-label="Pez dorado">
+          <span class="tail"></span><span class="body"><i class="fin"></i><i class="eye"></i></span>
+          <span class="lower-fin"></span>
+        </div>
+
+        <div class="decor-left">
+          <div class="plank plank-gold"></div>
+          <div class="plank plank-blue"></div>
+        </div>
+
+        <div class="sand">
+          <div class="sand-speckles" id="speckles"></div>
+          <div class="rock r1"></div><div class="rock r2"></div><div class="rock r3"></div>
+          <div class="rock r4"></div><div class="rock r5"></div><div class="rock r6"></div>
+          <div class="shell s1"></div><div class="shell s2"></div><div class="shell s3"></div>
+        </div>
+
+        <button class="sale-bubble" id="saleBubble">Sale<br><b>Time left</b></button>
+
+        <aside class="left-tools">
+          <button class="gear" title="Ajustes">⚙</button>
+          <button class="sound" title="Sonido">◉</button>
+          <button class="side-tool" title="Herramientas">▯<br>▯</button>
+        </aside>
+
+        <div class="tray" id="tray">
+          <button class="tray-slot" data-tool="net" title="Red">
+            <span class="net"><i></i></span>
+          </button>
+          <button class="tray-slot" data-tool="bucket" title="Cubeta">
+            <span class="bucket"></span>
+          </button>
+          <button class="tray-slot" data-tool="bottle" title="Agua">
+            <span class="bottle"></span>
+          </button>
+          <button class="tray-slot" data-tool="chest" title="Cofre">
+            <span class="chest"></span>
+          </button>
+          <button class="tray-slot" data-tool="shell" title="Concha">
+            <span class="shell-icon">◒</span>
+          </button>
+          <button class="tray-slot" data-tool="plant" title="Planta">
+            <span class="plant">♣</span>
+          </button>
+          <button class="tray-slot" data-tool="bag" title="Bolsa">
+            <span class="bag"></span>
+          </button>
+          <button class="tray-slot" data-tool="blue" title="Objeto azul">
+            <span class="blue-object"></span>
+          </button>
+        </div>
+
+        <div class="bottom-nav">
+          <button class="nav-btn search"><span class="nav-icon">◎</span><b>Buscar en la imagen</b></button>
+          <button class="nav-btn"><span class="nav-icon">♒</span><b>Feed</b></button>
+          <button class="nav-btn"><span class="nav-icon">✧</span><b>Clean</b></button>
+          <button class="nav-btn"><span class="nav-icon">✓</span><b>Click</b></button>
+          <div class="help-stack">
+            <button class="nav-help">?<small>ABD</small></button>
+            <button class="nav-help">?<small>ABD</small></button>
+            <button class="nav-help">?<small>ABD</small></button>
+            <button class="nav-help">?<small>ABD</small></button>
+          </div>
+          <div class="home-controls">
+            <button class="profile">♟</button>
+            <button class="nav-help red">!</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="toast" id="toast"></div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
